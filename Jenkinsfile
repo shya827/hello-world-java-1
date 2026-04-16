@@ -2,8 +2,8 @@ pipeline {
     agent any
 
     environment {// change the below to your jdk path
-        JAVA_HOME = "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot"
-        //JAVA_HOME = "C:\\Program Files\\java\\jdk-21.0.10"
+        //JAVA_HOME = "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot"
+        JAVA_HOME = "C:\\Program Files\\java\\jdk-21.0.10"
         PATH = "${JAVA_HOME}\\bin;${env.PATH}"
     }
 
